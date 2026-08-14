@@ -135,9 +135,16 @@ I build end-to-end AI applications — RAG pipelines, agentic workflows, and LLM
 
 ## 📈 GitHub Stats
 
+<!--
+  NOTE: Replace "github-readme-stats-yourname" below with your own
+  Vercel deployment domain once you've forked + deployed
+  anuraghazra/github-readme-stats with your own PAT_1 token.
+  See the setup steps we walked through for how to get that URL.
+-->
+
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Abdullah1dev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=0ea5e9&icon_color=0ea5e9&text_color=94a3b8"/>
-  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Abdullah1dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=0ea5e9&text_color=94a3b8"/>
+  <img height="180em" src="https://github-readme-stats-yourname.vercel.app/api?username=Abdullah1dev&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=0ea5e9&icon_color=0ea5e9&text_color=94a3b8"/>
+  <img height="180em" src="https://github-readme-stats-yourname.vercel.app/api/top-langs/?username=Abdullah1dev&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=0ea5e9&text_color=94a3b8"/>
 </p>
 
 <p align="center">
