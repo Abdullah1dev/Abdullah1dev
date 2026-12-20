@@ -18,7 +18,7 @@
 
 I'm an **AI Engineer** who designs and builds LLM-powered systems end to end: multi-agent workflows, retrieval-augmented generation (RAG) pipelines, and secure Python backends. My work focuses on making AI systems reliable, permission-aware, and measurable, with evaluation and testing built in.
 
-I study **Computer Science (AI & Machine Learning)** at Air University Islamabad (expected 2028).
+I study **Computer Science (AI & Machine Learning)** at Air University Islamabad.
 
 - 🧠 **What I build:** multi-agent systems, RAG pipelines, tool-using LLM agents, and the APIs around them
 - 🔭 **Currently building:** production-ready multi-agent systems with LangGraph, including CI/CD and deployment for OpsPilot
